@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Hub</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #1a0033, #4b0082);
+        color: white;
+        text-align: center;
+    }
+
+    header {
+        padding: 50px 20px;
+    }
+
+    h1 {
+        font-size: 60px;
+        margin: 0;
+        text-shadow: 0 0 20px #a020f0;
+    }
+
+    .tagline {
+        font-size: 20px;
+        margin-top: 10px;
+        color: #ccc;
+    }
+
+    .container {
+        margin-top: 50px;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.1);
+        border-radius: 20px;
+        padding: 20px;
+        margin: 20px auto;
+        width: 300px;
+        box-shadow: 0 0 20px rgba(160,32,240,0.5);
+    }
+
+    a {
+        color: #00ffff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    footer {
+        margin-top: 50px;
+        padding: 20px;
+        font-size: 14px;
+        color: #aaa;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>PROJECT HUB</h1>
+    <div class="tagline">Fast Delivery • Amazing Prices</div>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Prices</h2>
+        <p>Cheap prices from <strong>$1 - $5</strong></p>
+    </div>
+
+    <div class="card">
+        <h2>Join Our Discord</h2>
+        <p><a href="https://discord.gg/4psraudm" target="_blank">Click Here to Join</a></p>
+    </div>
+
+    <div class="card">
+        <h2>Owner</h2>
+        <p>PROJECT HUB OWNER</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Project Hub. All rights reserved.
+</footer>
+
+</body>
+</html>
